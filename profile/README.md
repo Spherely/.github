@@ -17,7 +17,8 @@
 | Repository | Scope | Interactive Companion |
 | :--- | :--- | :--- |
 | **[`Spherely/awesome-tennis-tactics`](https://github.com/Spherely/awesome-tennis-tactics)** | 20 verified tennis singles & doubles patterns, 2D vector diagrams, Coaching Playbooks & AI Agent Skill (`CC BY 4.0` / `MIT`) | **[Launch 3D MoCap Tactics Board →](https://www.playspherely.com/tactics/)** |
-| **[`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai)** | 70 verified Tennis AI resources across 7 categories (CV models, datasets, papers, smart courts, AI ball machines & apps) in 6 locales (`CC BY 4.0` / `MIT`) | **[Compare Tennis AI Apps Guide →](https://www.playspherely.com/guides/best-tennis-ai-apps/)** |
+| **[`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai)** | 70 verified Tennis AI resources across 7 categories (CV models, datasets, papers, smart courts, AI ball machines & apps) in 6 locales (`CC BY 4.0` / `MIT`) | **[Interactive Tennis AI Finder →](https://www.playspherely.com/guides/best-tennis-ai-apps/)** |
+| **[`Spherely/awesome-badminton-ai`](https://github.com/Spherely/awesome-badminton-ai)** | 65 verified Badminton AI resources (TrackNet/MonoTrack/WASB shuttle tracking, ShuttleSet & CoachAI datasets, papers, smart launchers & apps) in 6 locales (`CC BY 4.0` / `MIT`) | **[Spherely Badminton Guide →](https://www.playspherely.com/badminton/app/)** |
 
 ---
 
