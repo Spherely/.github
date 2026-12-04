@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/"><img src="https://raw.githubusercontent.com/Spherely/awesome-tennis-tactics/main/assets/banner.svg" alt="Spherely (小球圈) — AI Coach & Open Tactics for Racket Sports" width="100%" /></a>
+<a href="https://www.playspherely.com/"><img src="https://raw.githubusercontent.com/Spherely/.github/main/assets/banner.png" alt="Spherely (小球圈) — AI Coach & Open Tactics for Racket Sports" width="100%" /></a>
 
 # Spherely (小球圈)
 
